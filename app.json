@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "achievement-calendar",
+    "slug": "achievement-calendar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-notifications",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#241044"
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+"android": {
+  "package": "com.shambram.achievementcalendar",
+  "adaptiveIcon": {
+    "backgroundColor": "#241044",
+    "foregroundImage": "./assets/android-icon-foreground.png",
+    "monochromeImage": "./assets/android-icon-monochrome.png"
+  }
+},
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "dd1a79a9-3626-405e-b40d-c5abe2c303a7"
+      }
+    }
+  }
+}
